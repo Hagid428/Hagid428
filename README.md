@@ -1,64 +1,83 @@
-<div align="center"><img src="assets/red-scene.png" width="100%" alt="مشهد خيالي أحمر مظلم يمثل عالم هاجد حسن"/><br/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF2424&center=true&vCenter=true&width=700&lines=%D9%85%D8%B3%D9%84%D9%85%20%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%88%D8%A3%D8%B9%D8%AA%D8%B2%20%D8%A8%D8%AF%D9%8A%D9%86%D9%8A%20%D9%88%D9%87%D9%88%D9%8A%D8%AA%D9%8A;%D8%A3%D8%A8%D8%AD%D8%AB%20%D9%81%D9%8A%20%D8%A3%D8%B9%D9%85%D8%A7%D9%82%20%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA;%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B9%D9%83%D8%B3%D9%8A%D8%A9%20%D8%A5%D8%AD%D8%AF%D9%89%20%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%D9%8A;%D8%A3%D8%AA%D8%B9%D9%84%D9%85%20%D9%88%D8%A3%D8%AD%D9%84%D9%84%20%D9%88%D8%A3%D8%A8%D9%86%D9%8A%20%D8%A8%D9%84%D8%A7%20%D8%AD%D8%AF%D9%88%D8%AF" />هَاجِد حَسَن
+<div align="center">Hey, I'm Orhun! 👋
 
-━━━ الأَثَرُ الأَحْمَر ━━━
+""GitHub" (https://img.shields.io/badge/GitHub-Orhun-181717?style=for-the-badge&logo=github)" (https://github.com/orhun)
+""Website" (https://img.shields.io/badge/Website-orhun.dev-blue?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://orhun.dev)
+""Discord" (https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)" (https://discord.gg/WjEFnzC)
+""Threads" (https://img.shields.io/badge/Threads-Follow-000000?style=for-the-badge&logo=threads&logoColor=white)" (https://www.threads.net/@peterthehan)
+""YouTube" (https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)" (https://youtube.com/@peterthehan)
 
-مسلمٌ عربيٌّ، أعتز بديني وهويتي، وأفخر بانتمائي إلى لغة الضاد.
+</div><img align="left" src="https://raw.githubusercontent.com/orhun/orhun/refs/heads/master/assets/ratatui-spin-dark.gif#gh-dark-mode-only">
+<img align="left" src="https://raw.githubusercontent.com/orhun/orhun/refs/heads/master/assets/ratatui-spin-light.gif#gh-light-mode-only">About Me
 
-«ليس كل ما تراه هو الحقيقة، وليس كل ما تخفيه الأنظمة يستحيل اكتشافه.»
+👾 I'm Orhun.
 
-<sub>باحث في أعماق التقنية • مهتم بالهندسة العكسية • عاشق للاستكشاف</sub>
+🦀 An open-source developer with a deep passion for Rust and terminals.
 
-</div>---
+🐁 I cook "@ratatui" (https://github.com/ratatui).
 
-<div align="center">﷽
+""PGP" (https://img.shields.io/badge/pgp-0xF83424824B3E4B90-313131?style=flat&labelColor=545454&color=313131)" (https://github.com/orhun.gpg)
+""Views" (https://komarev.com/ghpvc/?username=orhun&style=flat&color=313131&label=views&abbreviated=true)" (https://github.com/orhun)
+""Grind Compliant" (https://img.shields.io/badge/Grind-Compliant-blue?style=flat&labelColor=545454&color=313131)" (https://github.com/grindhousedev/grindlines)
 
-</div>◈ مَن أكون؟
+<br>
+<br>
+<br>
+<br>⚡ GitHub Stats
 
-أنا هاجد حسن، مسلم عربي أعتز بديني الإسلامي، وأفخر بهويتي العربية ولغتي.
+I joined GitHub 10 years ago and have since pushed 33252 commits, opened 837 issues, submitted 1870 pull requests, and earned 23340 stars across 174 personal projects, with contributions to 101 public repositories.
 
-أرى في العلم والمعرفة طريقًا للارتقاء، وفي الفضول بداية كل اكتشاف.
+I'm currently on a 2860-day commit streak.
 
-أعمل على استكشاف العالم الرقمي وفهم ما يدور خلف واجهات البرمجيات، وأهتم بتحليل الأنظمة وكشف بنيتها الداخلية.
+🌀 Projects
 
-تحتل الهندسة العكسية مكانة مهمة في رحلتي التقنية، لكنها ليست حدودي ولا المجال الوحيد الذي أطمح إلى التعمق فيه.
+Rust| Other (Zig, C, Go, Python, Java, etc.)
+• "ratty" (https://github.com/orhun/ratty) - A GPU-rendered terminal emulator with inline 3D graphics<br>• "git-cliff" (https://github.com/orhun/git-cliff) - A highly customizable changelog generator<br>• "binsider" (https://github.com/orhun/binsider) - A TUI for analyzing binaries like a boss<br>• "kmon" (https://github.com/orhun/kmon) - Linux kernel manager and activity monitor<br>• "systeroid" (https://github.com/orhun/systeroid) - A more powerful alternative to sysctl<br>• "gpg-tui" (https://github.com/orhun/gpg-tui) - Terminal user interface for GnuPG<br>• "rustypaste" (https://github.com/orhun/rustypaste) - A minimal file upload/pastebin service<br>• "tuitar" (https://github.com/orhun/tuitar) - A portable guitar training tool & DIY kit<br>• "menyoki" (https://github.com/orhun/menyoki) - A tool for performing image operations on the command line<br>• "runst" (https://github.com/orhun/runst) - A dead simple notification daemon for Linux<br>• "halp" (https://github.com/orhun/halp) - A tool to get help with CLI tools<br>• "daktilo" (https://github.com/orhun/daktilo) - Turn your keyboard into a typewriter<br>• "arch-repro-status" (https://github.com/archlinux/arch-repro-status) - A tool for checking the reproducibility status of Arch Linux packages<br>• "godsays" (https://github.com/orhun/godsays) - Rust port of the Terry Davis' (RIP) "god says" program<br>• "battleship-rs" (https://github.com/orhun/battleship-rs) - Battleship game implemented in Rust<br>• "theattyr" (https://github.com/orhun/theattyr) - A terminal theater for playing VT100 art and animations<br>• "ratatui-splash-screen" (https://github.com/orhun/ratatui-splash-screen) - A Ratatui widget to turn any image to a splash screen<br>• "flawz" (https://github.com/orhun/flawz) - A Terminal UI for browsing security vulnerabilities (CVEs)| • "CoolModFiles" (https://github.com/orhun/CoolModFiles) - A web player that plays some cool MOD files randomly<br>• "linuxwave" (https://github.com/orhun/linuxwave) - A tool for generating music from the entropy of Linux<br>• "kermit" (https://github.com/orhun/kermit) - A VTE-based, simple and froggy terminal emulator<br>• "zps" (https://github.com/orhun/zps) - A small utility for listing and reaping zombie processes<br>• "alpkg" (https://github.com/orhun/alpkg) - A tool for setting up an Alpine Linux packaging environment<br>• "pkgtop" (https://github.com/orhun/pkgtop) - Interactive package manager and resource monitor for Linux<br>• "grapheneX" (https://github.com/grapheneX/grapheneX) - Automated system hardening framework<br>• "HydropotX" (https://github.com/orhun/HydropotX) - Automated and self-contained hydroponics system<br>• "k3pler" (https://github.com/orhun/k3pler) - Android network connection blocker and packet analyzer<br>• "RTLion" (https://github.com/RTLion-Framework) - Multipurpose RTL-SDR framework for RTL2832 based DVB-T receivers<br>• "rtl_map" (https://github.com/orhun/rtl_map) - A FFT-based visualizer for RTL-SDR devices<br>• "Picasso" (https://github.com/orhun/Picasso) - PIC16F877A based 5V/20MHz development board and PIC programmer<br>• "dotfiles" (https://github.com/orhun/dotfiles) - "/home/orhun/"
 
-أحب أن أفهم كيف تعمل الأشياء، ولماذا تعمل بهذه الطريقة، وما الذي يكمن خلف تفاصيلها.
+🛠️ What Am I Working On?
 
-◈ عوالم أستكشفها
+Category| Description
+Maintaining| "Ratatui" (https://github.com/ratatui) – A Rust library for cooking up TUIs.
+| "git-cliff" (https://github.com/orhun/git-cliff) – A CLI tool for generating changelogs.
+| Rust packages for "Arch Linux" (https://archlinux.org/packages/?maintainer=orhun) and "Alpine Linux" (https://pkgs.alpinelinux.org/packages?name=&branch=edge&repo=&arch=&maintainer=Orhun+Parmaks%C4%B1z).
+Building| A guitar training tool & DIY kit called "Tuitar" (https://github.com/orhun/tuitar).
+Writing| "Blog posts" (https://blog.orhun.dev).
+Yapping| "X" (https://x.com/orhundev) / "Mastodon" (https://fosstodon.org/@orhun) / "Bluesky" (https://bsky.app/profile/orhun.dev) / "LinkedIn" (https://www.linkedin.com/in/orhunp).
+Inspiring| you via "Grindhouse" (https://grindhouse.dev).
+Livestreaming| Everything on "YouTube" (https://www.youtube.com/@orhundev).
 
-المجال| اهتمامي
-الهندسة العكسية| تحليل البرمجيات وفهم بنيتها الداخلية
-أمن المعلومات| اكتشاف الثغرات وفهم آليات الحماية
-البرمجة منخفضة المستوى| استكشاف أعماق أنظمة التشغيل
-تطوير البرمجيات| بناء التطبيقات والأدوات
-الأتمتة| ابتكار حلول ذكية للمهام المتكررة
-الذكاء الاصطناعي| استكشاف الإمكانات والتقنيات الحديثة
-مجالات أخرى| لا حدود لما يمكن أن يثير فضولي
+🌐 Connect With Me
 
-◈ ترسانتي التقنية
+<div align="center"><a href="https://github.com/orhun">
+  <img alt="GitHub" title="GitHub" height="48" width="48" src="https://cdn.simpleicons.org/github">
+</a>
+<a href="https://discord.gg/WjEFnzC">
+  <img alt="Discord" title="Discord" height="48" width="48" src="https://cdn.simpleicons.org/discord">
+</a>
+<a href="https://www.threads.net/@peterthehan">
+  <img alt="Threads" title="Threads" height="48" width="48" src="https://cdn.simpleicons.org/threads">
+</a>
+<a href="https://youtube.com/@orhundev">
+  <img alt="YouTube" title="YouTube" height="48" width="48" src="https://cdn.simpleicons.org/youtube">
+</a></div>---
 
-<div align="center"><img src="https://skillicons.dev/icons?i=python,cpp,c,rust,cs,java,js,bash,linux,git,github,vscode&theme=dark" /></div><sub>أتعامل مع الأدوات بوصفها وسائل للتعلم والبناء، لا حدودًا لما يمكنني تعلمه.</sub>
+💖 Support My Work
 
-◈ سجلي الرقمي
+Buy merch at "Grindhouse" (https://grindhouse.dev) or "sponsor me" (https://github.com/sponsors/orhun) to support my work!
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080000&title_color=FF3030&icon_color=FF2020&text_color=E0D0D0" width="49%"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080000&title_color=FF3030&text_color=E0D0D0" width="49%"/></div>◈ أثر الخطوات
+✨ Sponsored by:
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=080000&color=FF4444&line=990000&point=FF2020&area=true&hide_border=true" width="100%"/></div>◈ الميثاق
-
-<div align="center">ديني هويتي، والعلم شغفي، والفضول دافعي.
-
-</div>- أعتز بإسلامي وعروبتي، ولا أرى بينهما وبين التقدم العلمي أي تعارض.
-- أبحث عن الفهم العميق، لا المعرفة السطحية.
-- أتعلم باستمرار، وأتقبل أن هناك دائمًا ما يستحق الاكتشاف.
-- أستخدم معرفتي في البناء والفهم والاستكشاف النافع.
-- لا أحصر نفسي في مجال واحد.
+<a href="https://terminaltrove.com/" target="_blank">
+  <img src="https://blog.orhun.dev/sponsors/terminal_trove.png" alt="Terminal Trove" height="40">
+</a><a href="https://recall.ai/" target="_blank">
+  <img src="https://blog.orhun.dev/sponsors/recall.jpg" alt="Recall" height="40">
+</a><a href="https://encore.dev/" target="_blank">
+  <img src="https://blog.orhun.dev/sponsors/encore.svg" alt="Encore" height="34">
+</a><a href="https://opensource.sap.com/" target="_blank">
+  <img src="https://blog.orhun.dev/sponsors/sap.png" alt="SAP" height="40">
+</a>Also big thanks to my "29 sponsors" (https://github.com/sponsors/orhun)!
 
 ---
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1200&color=FF2020&center=true&vCenter=true&width=650&lines=%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9%20%D8%A3%D8%B9%D9%85%D9%82%20%D9%85%D9%85%D8%A7%20%D8%AA%D8%B1%D9%89;%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A3%D9%88%D8%B3%D8%B9%20%D9%85%D9%85%D8%A7%20%D8%AA%D8%B8%D9%86;%D9%88%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9%20%D9%84%D9%85%20%D8%AA%D9%86%D8%AA%D9%87%D9%90" /><br/>هَاجِد حَسَن
-
-من أرض العرب، وبهوية الإسلام، إلى آفاق لا تعرف الحدود.
-
-<sub>انتهى السجل... ولم ينتهِ البحث.</sub>
+<div align="center">~ "orhun.dev" (https://orhun.dev/)
 
 </div>
