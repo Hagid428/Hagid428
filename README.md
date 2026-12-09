@@ -1,11 +1,11 @@
 
 <div dir="rtl" align="right">
 
-# 🕌 مرحباً بك في عالمي التقني
+# هاجد حسن
 
-### ⚜️ الهوية العربية الإسلامية | الهندسة العكسية | علوم الحاسب
+### ⚜️ الهندسة العكسية | علوم الحاسب
 
-أعتز بهويتي العربية والإسلامية، وأفتخر بانتمائي لحضارةٍ جعلت العلم والمعرفة أساساً للنهضة والتقدم.
+أعتز بهويتي العربية والإسلامية، وأفتخر بانتمائي إلى حضارةٍ جعلت العلم والمعرفة أساسًا للنهضة والتقدم.
 
 أنا متخصص في **الهندسة العكسية وعلوم الحاسب**، وشغوف بفهم الأنظمة والبرمجيات وتحليل بنيتها الداخلية، واستكشاف أسرار عملها.
 
@@ -16,47 +16,39 @@
 - 🧠 متخصص في الهندسة العكسية.
 - 💻 مهتم بعلوم الحاسب ومعمارية الحاسوب.
 - 🔬 شغوف بتحليل البرمجيات والملفات التنفيذية.
-- 🔐 مهتم بأمن المعلومات وتحليل الأنظمة.
-- 📚 أؤمن بالتعلم المستمر وتطوير المعرفة.
+- 🔐 مهتم بتحليل الأنظمة وإعادة بنائها.
+- 📚 مهتم بالبحث العلمي والنهوض بالوطن العربي.
 
 ---
 
 ## 🛠️ ترسانة الأدوات
 
-### 🔍 الهندسة العكسية وتحليل البرمجيات
+### 🔍 الهندسة العكسية
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IDA_Pro-1E293B?style=for-the-badge&logo=hexo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ghidra-8B0000?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/GDB-34495E?style=for-the-badge&logo=gnu&logoColor=white" />
-  <img src="https://img.shields.io/badge/x64dbg-263238?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Binary_Ninja-6C3483?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/ZArchiver-263238?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/MT_Manager-1565C0?style=for-the-badge&logo=android&logoColor=white" />
 </p>
 
 ### 💻 لغات البرمجة
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 🖥️ أنظمة التشغيل
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
 </p>
 
-### ⚙️ أدوات التطوير
+### ⚙️ الأدوات والتطبيقات التي أستخدمها
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnometerminal&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeAssist-2563EB?style=for-the-badge&logo=android&logoColor=white" />
 </p>
 
 ---
@@ -68,19 +60,20 @@
 | 🔬 | الهندسة العكسية |
 | 🧠 | معمارية الحاسوب |
 | 🔍 | تحليل البرمجيات |
-| 🔐 | أمن المعلومات |
+| 🔐 | تحليل الأنظمة وإعادة بنائها |
 | ⚙️ | تحليل الملفات التنفيذية |
 | 💻 | علوم الحاسب |
+| 📚 | البحث العلمي |
 
 ---
 
-## 🕌 هويتي واعتزازي
+## ⚓ هويتي واعتزازي
 
 أعتز بلغتي العربية، وهويتي الإسلامية، وتاريخ أمتي وحضارتها.
 
 أؤمن أن التقدم العلمي لا يتعارض مع الأصالة، وأننا نستطيع الجمع بين العلم الحديث والقيم الراسخة.
 
-أسعى لأن أكون جزءاً من نهضة تقنية عربية، وأن أساهم بعلمي ومعرفتي في خدمة مجتمعي.
+أسعى لأن أكون جزءًا من نهضة تقنية عربية، وأن أساهم بعلمي ومعرفتي في خدمة مجتمعي والنهوض بوطننا العربي.
 
 ---
 
@@ -88,7 +81,8 @@
 
 ### ⚜️ العلم قوة، والهوية فخر، والإتقان رسالة ⚜️
 
-**صناعة المعرفة تبدأ بالفهم، والتميز يبدأ بالإتقان.**
+**سأمضي وإن طال الطريقُ بعزمي  
+فإنّ ثباتَ الحرِّ يصنعُ مجدَهُ**
 
 </div>
 </div>
