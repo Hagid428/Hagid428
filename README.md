@@ -26,29 +26,29 @@
 ### 🔍 الهندسة العكسية
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ZArchiver-263238?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/MT_Manager-1565C0?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/ZArchiver-263238?style=for-the-badge" alt="ZArchiver" />
+  <img src="https://img.shields.io/badge/MT_Manager-1565C0?style=for-the-badge" alt="MT Manager" />
 </p>
 
 ### 💻 لغات البرمجة
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
 ### 🖥️ أنظمة التشغيل
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
 </p>
 
 ### ⚙️ الأدوات والتطبيقات التي أستخدمها
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnometerminal&logoColor=white" />
-  <img src="https://img.shields.io/badge/CodeAssist-2563EB?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge" alt="Termux" />
+  <img src="https://img.shields.io/badge/CodeAssist-2563EB?style=for-the-badge" alt="CodeAssist" />
 </p>
 
 ---
