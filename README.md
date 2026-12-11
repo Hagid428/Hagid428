@@ -25,7 +25,7 @@
 <div align="center">
 
 <a href="https://youtube.com/channel/UC0mgNW63nALp0baKBVZJDcw?si=mnzPYYelu_IEv2WR"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="github.com/Hagid428"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/Hagid428"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://t.zip/g/upzrAH_Tk2lQ6xJd?ref=JYWhpPaEvs"><img src="https://img.shields.io/badge/Tarteel-0F766E?style=for-the-badge" alt="Tarteel"/></a>
 
 </div>
