@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=أهلاً%20بك%20في%20ملفي&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Vibe%20Coder%20%7C%20أبني%20بالذكاء%20الاصطناعي&descAlignY=60&descSize=20" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=700&size=24&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=مرحباً%2C+أنا+[اسمك+هنا]+👋;أنا+Vibe+Coder+✨;أحوّل+الفكرة+إلى+مشروع+بالذكاء+الاصطناعي+🚀;أوصف+اللي+في+دماغي+والـAI+يكتب+الكود+🤖" alt="Typing SVG" />
-</a>
-
 </div>
 
 <div dir="rtl" align="right">
