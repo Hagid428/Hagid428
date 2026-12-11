@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=أهلاً%20أنا%20هاجد%20حسن&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Vibe%20Coder%20%7C%20أعتز%20بكوني%20مسلمًا&descAlignY=60&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=أهلاً%20أنا%20هاجد%20حسن&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=أعتز%20بكوني%20مسلمًا&descAlignY=60&descSize=20" width="100%"/>
 
 </div>
 
